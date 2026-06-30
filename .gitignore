@@ -1,0 +1,11 @@
+programa.exe
+programa
+*.o
+*.obj
+*.exe
+*.out
+*.ilk
+*.pdb
+*.dll
+*.lib
+.vs/
